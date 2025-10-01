@@ -158,7 +158,6 @@ button {
     font-size: 14px;
     border: 1px solid #999;
     background: #f5f5f5;
-    cursor: pointer;
 }
 
 .center_right {
@@ -195,4 +194,5 @@ button {
     background-color: #D47D7D;
     color: white;    
 }
+
 
