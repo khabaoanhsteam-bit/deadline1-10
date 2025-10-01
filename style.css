@@ -90,7 +90,7 @@ header {
 
 .center_middle {
     width: 70%;
-    height: 70vh;
+    height: 75vh;
     background-color: white;
 }
 
@@ -195,3 +195,4 @@ button {
     background-color: #D47D7D;
     color: white;    
 }
+
